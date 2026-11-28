@@ -26,4 +26,4 @@ protocols score at chance on pure noise and that pre-split CSP does not.
 
 Raw data: PhysioNet EEGMMIDB (doi:10.13026/C28G6P) and the stroke corpus
 of Liu et al. (doi:10.1038/s41597-023-02787-8). The frozen preprocessed
-dataset used for every reported value is archived on Zenodo (doi:10.5281/zenodo.22885171).
+dataset used for every reported value is archived on Zenodo: version 2.0, doi:10.5281/zenodo.24637183 (version 1, doi:10.5281/zenodo.22885171, is the original submission).
