@@ -99,7 +99,7 @@ def main():
     fig.colorbar(im, ax=axes, shrink=0.6, label="|pattern| (normalised)")
     os.makedirs(os.path.join(ROOT, "figures"), exist_ok=True)
     out = os.path.join(ROOT, "figures", "fig2_csp_patterns.png")
-    fig.savefig(out, dpi=200, bbox_inches="tight")
+    fig.savefig(out, dpi=300, bbox_inches="tight")
     json.dump(summary, open(os.path.join(ROOT, "outputs", "csp_patterns.json"), "w"), indent=1)
     print("wrote", out)
     for label, v in summary.items():
