@@ -85,7 +85,7 @@ ax.set_title(f"Stroke: laterality vs decodability\nSpearman rho = {rho:+.3f}, p 
              fontsize=10)
 fig.tight_layout()
 out = os.path.join(ROOT, "outputs", "figures", "erd_vs_accuracy.png")
-fig.savefig(out, dpi=150)
+fig.savefig(out, dpi=300)
 print(f"\nwrote {out}")
 
 json.dump({"laterality": lat, "accuracy": {i: acc[i] for i in ids},

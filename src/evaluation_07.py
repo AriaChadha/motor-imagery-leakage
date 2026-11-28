@@ -79,7 +79,7 @@ def plot_accuracy_by_phase(phase_results: dict, fig_dir: str) -> str:
     ax.legend(handles=handles, fontsize=8, loc="lower right")
     ax.grid(axis="y", alpha=0.3)
     path = os.path.join(fig_dir, "accuracy_by_phase.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 
@@ -109,7 +109,7 @@ def plot_within_vs_cross(phase_results: dict, fig_dir: str) -> str:
     ax.legend(fontsize=9)
     ax.grid(axis="y", alpha=0.3)
     path = os.path.join(fig_dir, "within_vs_cross.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 
@@ -142,7 +142,7 @@ def plot_improvement_delta(phase_results: dict, fig_dir: str) -> str:
         ax.set_ylim(min(0, min(finite) * 1.5), max(max(finite) * 1.45, 0.05))
     ax.grid(axis="y", alpha=0.3)
     path = os.path.join(fig_dir, "improvement_delta.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 
@@ -166,7 +166,7 @@ def plot_amplification_dist(factors: dict, fig_dir: str) -> str:
     plt.suptitle("Amplification factors, subject reference",
                  fontsize=12, fontweight="bold")
     path = os.path.join(fig_dir, "amplification_dist.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 
@@ -201,7 +201,7 @@ def plot_per_subject_paired(phase_results: dict, fig_dir: str) -> str:
     plt.suptitle("Per-subject accuracy, paired across phases",
                  fontsize=12, fontweight="bold")
     path = os.path.join(fig_dir, "per_subject_paired.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 
@@ -240,7 +240,7 @@ def plot_navigation(navigation: Dict[str, Dict[str, List[TrialResult]]],
     plt.suptitle("Navigation outcomes by group and phase",
                  fontsize=12, fontweight="bold")
     path = os.path.join(fig_dir, "navigation.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 
@@ -266,7 +266,7 @@ def plot_latency_dist(navigation: Dict[str, Dict[str, List[TrialResult]]],
     ax.set_title("Command latency distribution", fontsize=12, fontweight="bold")
     ax.grid(axis="y", alpha=0.3)
     path = os.path.join(fig_dir, "latency_dist.png")
-    plt.tight_layout(); plt.savefig(path, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(path, dpi=300); plt.close()
     return path
 
 

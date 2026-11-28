@@ -91,7 +91,7 @@ def main():
         ax[1, j].grid(alpha=.3)
     od = os.path.join(ROOT, "outputs", "figures"); os.makedirs(od, exist_ok=True)
     fp = os.path.join(od, "erd_check.png")
-    plt.tight_layout(); plt.savefig(fp, dpi=150); plt.close()
+    plt.tight_layout(); plt.savefig(fp, dpi=300); plt.close()
     h, s = S["healthy"], S["stroke"]
     hok = (h["d3"] < 0 and h["d4"] > 0) or (abs(h["dli"]) > .15 and h["p"] < .01)
     sok = (s["d3"] < 0 and s["d4"] > 0) and abs(s["dli"]) > .15 and s["p"] < .01

@@ -59,5 +59,5 @@ for j, g in enumerate(GROUPS):
     ax[j].legend(fontsize=9); ax[j].grid(axis="y", alpha=.3)
 od = os.path.join(ROOT, "outputs", "figures"); os.makedirs(od, exist_ok=True)
 fp = os.path.join(od, "subject_laterality.png")
-plt.tight_layout(); plt.savefig(fp, dpi=150); plt.close()
+plt.tight_layout(); plt.savefig(fp, dpi=300); plt.close()
 print(f"\nFigure: {fp}")
