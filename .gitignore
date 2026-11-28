@@ -21,3 +21,20 @@ outputs/figures/rf_vs_eegnet.png
 outputs/figures/simulation_grid.png
 outputs/figures/statistical_summary.png
 outputs/figures/trial_variability.png
+
+# old-project leftovers, kept locally only
+pipeline_output.txt
+SETUP.py
+generate_sim_image.py
+check_phase2_factors.py
+leakage_rerun.txt
+src/outputs/
+outputs/run_log.txt
+outputs/*BACKUP*
+outputs/robustness_test.csv
+outputs/leakage_run1.txt
+outputs/perm_log.txt
+outputs/doi_check.txt
+outputs/report.pdf
+log_*.txt
+logs*/
